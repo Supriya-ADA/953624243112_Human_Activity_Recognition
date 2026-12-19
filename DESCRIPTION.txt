@@ -1,3 +1,0 @@
-The AI-Based Smart Learning System is an intelligent educational platform that uses Artificial Intelligence to provide personalized learning experiences for students. It recommends suitable study materials, conducts online quizzes, analyzes student performance, tracks learning progress, and provides instant feedback. The system helps students improve their knowledge and makes learning easier, smarter, and more effective.
-
-
