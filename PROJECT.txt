@@ -1,0 +1,1 @@
+Human Activity Recognition (HAR) is a technology that uses artificial intelligence (AI), machine learning (ML), and deep learning to identify and classify human activities based on data collected from sensors, cameras, or wearable devices.
